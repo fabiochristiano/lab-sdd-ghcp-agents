@@ -1,0 +1,161 @@
+{
+  "cpf": "11111111111",
+  "nome": "Helena Soares",
+  "referencia": "2026-05-31",
+  "movimentacoes": [
+    {
+      "data": "2026-04-28",
+      "tipo": "Rendimento",
+      "produto": "TESOURO IPCA+ 2032",
+      "instituicao": "BANCO XPTO S.A.",
+      "quantidade": 1,
+      "precoUnitario": 318.5,
+      "valorTotal": 318.5,
+      "natureza": "ENTRADA",
+      "dataExtenso": "28 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-22",
+      "tipo": "APLICAÇÃO",
+      "produto": "LCI BANCO ALFA - 22/04/2029",
+      "instituicao": "BANCO ALFA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 5000.0,
+      "valorTotal": 5000.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "22 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-18",
+      "tipo": "Rendimento",
+      "produto": "CDB DI - BANCO BETA - 30/06/2027",
+      "instituicao": "BANCO BETA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 412.0,
+      "valorTotal": 412.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "18 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-15",
+      "tipo": "DIVIDENDO",
+      "produto": "TAEE11 - TRANSMISSORA ALIANÇA DE ENERGIA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 100,
+      "precoUnitario": 0.95,
+      "valorTotal": 95.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "15 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-15",
+      "tipo": "JCP",
+      "produto": "BBSE3 - BB SEGURIDADE",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 80,
+      "precoUnitario": 0.88,
+      "valorTotal": 70.4,
+      "natureza": "ENTRADA",
+      "dataExtenso": "15 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-12",
+      "tipo": "APLICAÇÃO",
+      "produto": "TESOURO SELIC 2030",
+      "instituicao": "BANCO XPTO S.A.",
+      "quantidade": 2,
+      "precoUnitario": 1450.0,
+      "valorTotal": 2900.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "12 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-12",
+      "tipo": "APLICAÇÃO",
+      "produto": "LCA BANCO GAMA - 12/04/2029",
+      "instituicao": "BANCO GAMA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 2000.0,
+      "valorTotal": 2000.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "12 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-05",
+      "tipo": "Rendimento",
+      "produto": "LCA BANCO GAMA - 05/04/2028",
+      "instituicao": "BANCO GAMA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 280.0,
+      "valorTotal": 280.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "5 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-03-28",
+      "tipo": "Rendimento",
+      "produto": "TESOURO IPCA+ 2032",
+      "instituicao": "BANCO XPTO S.A.",
+      "quantidade": 1,
+      "precoUnitario": 312.4,
+      "valorTotal": 312.4,
+      "natureza": "ENTRADA",
+      "dataExtenso": "28 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-20",
+      "tipo": "APLICAÇÃO",
+      "produto": "CDB PRÉ - BANCO BETA - 20/03/2028",
+      "instituicao": "BANCO BETA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 3200.0,
+      "valorTotal": 3200.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "20 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-15",
+      "tipo": "JCP",
+      "produto": "ITSA4 - ITAÚSA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 200,
+      "precoUnitario": 0.32,
+      "valorTotal": 64.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "15 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-15",
+      "tipo": "DIVIDENDO",
+      "produto": "TAEE11 - TRANSMISSORA ALIANÇA DE ENERGIA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 100,
+      "precoUnitario": 0.92,
+      "valorTotal": 92.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "15 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-10",
+      "tipo": "RESGATE",
+      "produto": "CDB DI - BANCO DELTA - 10/03/2026",
+      "instituicao": "BANCO DELTA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 4180.0,
+      "valorTotal": 4180.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "10 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-05",
+      "tipo": "Rendimento",
+      "produto": "CDB DI - BANCO BETA - 30/06/2027",
+      "instituicao": "BANCO BETA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 405.0,
+      "valorTotal": 405.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "5 DE MARÇO DE 2026"
+    }
+  ]
+}

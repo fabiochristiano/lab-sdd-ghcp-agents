@@ -1,0 +1,161 @@
+{
+  "cpf": "22222222222",
+  "nome": "Lucas Pereira",
+  "referencia": "2026-05-31",
+  "movimentacoes": [
+    {
+      "data": "2026-04-29",
+      "tipo": "DIVIDENDO",
+      "produto": "BBSE3 - BB SEGURIDADE",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 300,
+      "precoUnitario": 0.88,
+      "valorTotal": 264.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "29 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-24",
+      "tipo": "JCP",
+      "produto": "ITUB4 - ITAÚ UNIBANCO PN",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 180,
+      "precoUnitario": 0.42,
+      "valorTotal": 75.6,
+      "natureza": "ENTRADA",
+      "dataExtenso": "24 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-20",
+      "tipo": "COMPRA",
+      "produto": "ABEV3 - AMBEV S.A.",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 250,
+      "precoUnitario": 13.4,
+      "valorTotal": 3350.0,
+      "natureza": "SAIDA",
+      "dataExtenso": "20 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-20",
+      "tipo": "COMPRA",
+      "produto": "WEGE3 - WEG S.A.",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 40,
+      "precoUnitario": 52.3,
+      "valorTotal": 2092.0,
+      "natureza": "SAIDA",
+      "dataExtenso": "20 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-16",
+      "tipo": "APLICAÇÃO",
+      "produto": "CDB DI - BANCO BETA - 16/04/2030",
+      "instituicao": "BANCO BETA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 4000.0,
+      "valorTotal": 4000.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "16 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-11",
+      "tipo": "DIVIDENDO",
+      "produto": "EGIE3 - ENGIE BRASIL ENERGIA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 150,
+      "precoUnitario": 1.1,
+      "valorTotal": 165.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "11 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-08",
+      "tipo": "VENDA",
+      "produto": "MGLU3 - MAGAZINE LUIZA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 500,
+      "precoUnitario": 6.3,
+      "valorTotal": 3150.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "8 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-08",
+      "tipo": "COMPRA",
+      "produto": "BBAS3 - BANCO DO BRASIL",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 100,
+      "precoUnitario": 28.5,
+      "valorTotal": 2850.0,
+      "natureza": "SAIDA",
+      "dataExtenso": "8 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-04-02",
+      "tipo": "Rendimento",
+      "produto": "TESOURO IPCA+ 2029",
+      "instituicao": "BANCO XPTO S.A.",
+      "quantidade": 1,
+      "precoUnitario": 215.0,
+      "valorTotal": 215.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "2 DE ABRIL DE 2026"
+    },
+    {
+      "data": "2026-03-26",
+      "tipo": "VENDA",
+      "produto": "WEGE3 - WEG S.A.",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 80,
+      "precoUnitario": 51.2,
+      "valorTotal": 4096.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "26 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-19",
+      "tipo": "DIVIDENDO",
+      "produto": "TAEE11 - TRANSMISSORA ALIANÇA DE ENERGIA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 220,
+      "precoUnitario": 0.95,
+      "valorTotal": 209.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "19 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-12",
+      "tipo": "COMPRA",
+      "produto": "RAIL3 - RUMO S.A.",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 150,
+      "precoUnitario": 22.4,
+      "valorTotal": 3360.0,
+      "natureza": "SAIDA",
+      "dataExtenso": "12 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-12",
+      "tipo": "COMPRA",
+      "produto": "EGIE3 - ENGIE BRASIL ENERGIA",
+      "instituicao": "CORRETORA SIGMA CV S/A",
+      "quantidade": 80,
+      "precoUnitario": 41.2,
+      "valorTotal": 3296.0,
+      "natureza": "SAIDA",
+      "dataExtenso": "12 DE MARÇO DE 2026"
+    },
+    {
+      "data": "2026-03-04",
+      "tipo": "RESGATE",
+      "produto": "LCI BANCO ALFA - 04/03/2026",
+      "instituicao": "BANCO ALFA S.A.",
+      "quantidade": 1,
+      "precoUnitario": 5300.0,
+      "valorTotal": 5300.0,
+      "natureza": "ENTRADA",
+      "dataExtenso": "4 DE MARÇO DE 2026"
+    }
+  ]
+}
