@@ -9,7 +9,7 @@
 | **Participante do lab** | [`lab-guide/README.md`](lab-guide/README.md) — instruções passo a passo (90 min) |
 | **Curioso sobre o cenário** | [`docs/1-envisioning/modernizacao-jornada-investidor.md`](docs/1-envisioning/modernizacao-jornada-investidor.md) |
 | **Curioso sobre a arquitetura** | [`docs/architecture/plan.md`](docs/architecture/plan.md) e ADRs em [`docs/architecture/decisions/`](docs/architecture/decisions/) |
-| **Curioso sobre os agents/skills** | [`.github/README.md`](.github/README.md) |
+| **Curioso sobre os agents/skills** | [`.github/README_AGENTS.md`](.github/README_AGENTS.md) |
 
 ## Estrutura
 
