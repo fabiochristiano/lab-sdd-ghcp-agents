@@ -106,7 +106,7 @@ Bordas em `--color-border`.
 ```
 
 ### `.badge`
-Pílula para tipo de movimentação. Modificadores:
+Pílula para tipo de movimentação. Largura mínima fixa (`5rem`) e texto centralizado para alinhar colunas em listas. Modificadores:
 - `.badge--entrada` — fundo `--color-success`, texto branco.
 - `.badge--saida` — fundo `--color-danger`, texto branco.
 

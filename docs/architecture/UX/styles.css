@@ -212,6 +212,8 @@ h2 {
   font-weight: var(--fw-bold);
   color: #ffffff;
   letter-spacing: 0.06em;
+  min-width: 5rem;
+  text-align: center;
 }
 .badge--entrada { background: var(--color-success); }
 .badge--saida   { background: var(--color-danger); }
@@ -220,3 +222,43 @@ h2 {
 .muted      { color: var(--color-muted); font-size: var(--fs-small); }
 .text-right { text-align: right; }
 .text-cyan  { color: var(--color-cyan); font-weight: var(--fw-bold); letter-spacing: 0.08em; }
+
+/* ===== Home — layout local (F3) ===== */
+.home-topo {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--sp-4);
+}
+.home-carteira {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: var(--sp-4);
+  align-items: center;
+}
+.home-carteira > * { min-width: 0; }
+.home-carteira__grafico {
+  position: relative;
+  height: 240px;
+}
+.home-evolucao {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: var(--sp-4);
+}
+.home-evolucao > * { min-width: 0; }
+.home-evolucao__grafico {
+  position: relative;
+  height: 280px;
+}
+.home-evolucao__lista ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.home-evolucao__lista li {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--sp-2) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.home-evolucao__lista li:last-child { border-bottom: none; }
