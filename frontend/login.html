@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Jornada do Investidor</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script type="module" src="assets/login.js" defer></script>
+</head>
+<body data-page="login">
+    <main class="main">
+        <div class="container">
+            <h1>Acessar a Área do Investidor</h1>
+            <p class="muted">Login simulado para homologação — qualquer senha é aceita.</p>
+
+            <form id="login-form">
+                <div class="field">
+                    <label for="cpf">CPF</label>
+                    <input id="cpf" name="cpf" type="text" required maxlength="14" autocomplete="off" inputmode="numeric">
+                </div>
+
+                <div class="field">
+                    <label for="senha">SENHA</label>
+                    <input id="senha" name="senha" type="password" required autocomplete="off">
+                </div>
+
+                <p id="login-erro" class="muted" role="alert" aria-live="polite"></p>
+
+                <button type="submit" class="btn">ENTRAR</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
