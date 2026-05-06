@@ -17,15 +17,15 @@
 
 **PowerShell (Windows):**
 ```powershell
-git clone <URL_DO_REPO> jornada-investidor
-cd jornada-investidor
+git clone https://github.com/fabiochristiano/lab-sdd-ghcp-agents.git
+cd lab-sdd-ghcp-agents
 code .
 ```
 
 **Bash (Linux/macOS/WSL):**
 ```bash
-git clone <URL_DO_REPO> jornada-investidor
-cd jornada-investidor
+git clone https://github.com/fabiochristiano/lab-sdd-ghcp-agents.git
+cd lab-sdd-ghcp-agents
 code .
 ```
 
