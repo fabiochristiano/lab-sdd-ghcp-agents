@@ -1,0 +1,97 @@
+{
+  "cpf": "33333333333",
+  "nome": "Camila Andrade",
+  "referencia": "2026-05-31",
+  "resumo": {
+    "patrimonioTotal": 320000.0,
+    "crescimento30DiasValor": -3200.0,
+    "crescimento30DiasPercentual": -0.99,
+    "proventos90Dias": 4500.0
+  },
+  "carteira": [
+    {
+      "classe": "Renda Fixa",
+      "valor": 48000.0,
+      "percentual": 15.0
+    },
+    {
+      "classe": "Renda Variável",
+      "valor": 272000.0,
+      "percentual": 85.0
+    }
+  ],
+  "evolucaoPatrimonial": [
+    {
+      "periodo": "2025-06",
+      "valor": 280000.0,
+      "rotuloGrafico": "JUN. 25",
+      "rotuloLista": "Junho/25"
+    },
+    {
+      "periodo": "2025-07",
+      "valor": 295000.0,
+      "rotuloGrafico": "JUL. 25",
+      "rotuloLista": "Julho/25"
+    },
+    {
+      "periodo": "2025-08",
+      "valor": 288500.0,
+      "rotuloGrafico": "AGO. 25",
+      "rotuloLista": "Agosto/25"
+    },
+    {
+      "periodo": "2025-09",
+      "valor": 305000.0,
+      "rotuloGrafico": "SET. 25",
+      "rotuloLista": "Setembro/25"
+    },
+    {
+      "periodo": "2025-10",
+      "valor": 312800.0,
+      "rotuloGrafico": "OUT. 25",
+      "rotuloLista": "Outubro/25"
+    },
+    {
+      "periodo": "2025-11",
+      "valor": 298400.0,
+      "rotuloGrafico": "NOV. 25",
+      "rotuloLista": "Novembro/25"
+    },
+    {
+      "periodo": "2025-12",
+      "valor": 318900.0,
+      "rotuloGrafico": "DEZ. 25",
+      "rotuloLista": "Dezembro/25"
+    },
+    {
+      "periodo": "2026-01",
+      "valor": 327500.0,
+      "rotuloGrafico": "JAN. 26",
+      "rotuloLista": "Janeiro/26"
+    },
+    {
+      "periodo": "2026-02",
+      "valor": 314200.0,
+      "rotuloGrafico": "FEV. 26",
+      "rotuloLista": "Fevereiro/26"
+    },
+    {
+      "periodo": "2026-03",
+      "valor": 325700.0,
+      "rotuloGrafico": "MAR. 26",
+      "rotuloLista": "Março/26"
+    },
+    {
+      "periodo": "2026-04",
+      "valor": 323200.0,
+      "rotuloGrafico": "ABR. 26",
+      "rotuloLista": "Abril/26"
+    },
+    {
+      "periodo": "2026-05",
+      "valor": 320000.0,
+      "rotuloGrafico": "MAI. 26",
+      "rotuloLista": "Maio/26"
+    }
+  ]
+}
