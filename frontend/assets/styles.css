@@ -1,0 +1,222 @@
+/* =============================================================================
+   styles.css — Jornada do Investidor
+   Implementação canônica dos tokens (tokens.md) e componentes (components.md).
+   ATENÇÃO: este arquivo é versionado em docs/architecture/UX/. Em F1, é copiado
+   para frontend/assets/styles.css. Nenhuma tela deve sobrescrever cores, fontes
+   ou espaçamentos definidos aqui.
+   ========================================================================== */
+
+:root {
+  /* Cores — marca */
+  --color-primary:   #0A1E6B;
+  --color-primary-2: #5B6CF0;
+  --color-accent:    #F5C542;
+  --color-cyan:      #33B8D4;
+
+  /* Cores — semânticas */
+  --color-success: #0D8C5C;
+  --color-danger:  #C62828;
+
+  /* Cores — neutros */
+  --color-bg:      #F5F5F7;
+  --color-surface: #FFFFFF;
+  --color-text:    #2A2A3A;
+  --color-muted:   #8A8A99;
+  --color-border:  #E5E5EC;
+  --color-field:   #F0F0F3;
+
+  /* Tipografia */
+  --font-sans: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --fs-h1:    2rem;
+  --fs-h2:    1.25rem;
+  --fs-body:  0.95rem;
+  --fs-small: 0.8rem;
+  --fw-regular: 400;
+  --fw-bold:    600;
+  --fw-cta:     700;
+
+  /* Espaçamento (escala 4px) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 16px;
+  --sp-4: 24px;
+  --sp-5: 32px;
+  --sp-6: 48px;
+
+  /* Forma */
+  --radius:      8px;
+  --radius-lg:   24px;
+  --radius-pill: 9999px;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06);
+
+  /* Layout */
+  --sidebar-width: 72px;
+  --container-max: 1200px;
+}
+
+/* Reset mínimo */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+button { font: inherit; cursor: pointer; }
+
+/* Tipografia */
+h1 {
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-regular);
+  margin: 0 0 var(--sp-4);
+  color: var(--color-text);
+}
+h2 {
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  margin: 0 0 var(--sp-3);
+  color: var(--color-primary);
+}
+
+/* ===== Layout ===== */
+.app { display: flex; min-height: 100vh; }
+
+.sidebar {
+  width: var(--sidebar-width);
+  background: var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--sp-3) 0;
+  gap: var(--sp-4);
+}
+.sidebar__link {
+  color: var(--color-cyan);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+.sidebar__link--active { color: #ffffff; }
+
+.main {
+  flex: 1;
+  padding: var(--sp-4) var(--sp-5);
+}
+
+.topbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--sp-4);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  padding: var(--sp-4);
+  margin-bottom: var(--sp-4);
+}
+.card--banner-primary {
+  background: var(--color-primary);
+  color: #ffffff;
+}
+.card--banner-primary h2 { color: #ffffff; }
+
+.card--total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+.card--total .card__valor {
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+/* ===== Formulário ===== */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  background: var(--color-field);
+  border-radius: var(--radius);
+  padding: var(--sp-2) var(--sp-3);
+  margin-bottom: var(--sp-3);
+}
+.field label {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  color: var(--color-cyan);
+  letter-spacing: 0.04em;
+}
+.field input {
+  border: none;
+  background: transparent;
+  font: inherit;
+  color: var(--color-text);
+  outline: none;
+  padding: var(--sp-1) 0;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-lg);
+  padding: var(--sp-3) var(--sp-5);
+  font-weight: var(--fw-cta);
+  letter-spacing: 0.1em;
+}
+.btn:hover  { filter: brightness(0.95); }
+.btn:active { filter: brightness(0.90); }
+
+/* ===== Tabela ===== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+}
+.table th, .table td {
+  padding: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: middle;
+}
+.table th {
+  color: var(--color-muted);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.02em;
+}
+.table td.text-right, .table th.text-right { text-align: right; }
+
+/* ===== Badge ===== */
+.badge {
+  display: inline-block;
+  padding: var(--sp-1) var(--sp-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-bold);
+  color: #ffffff;
+  letter-spacing: 0.06em;
+}
+.badge--entrada { background: var(--color-success); }
+.badge--saida   { background: var(--color-danger); }
+
+/* ===== Utilitários ===== */
+.muted      { color: var(--color-muted); font-size: var(--fs-small); }
+.text-right { text-align: right; }
+.text-cyan  { color: var(--color-cyan); font-weight: var(--fw-bold); letter-spacing: 0.08em; }

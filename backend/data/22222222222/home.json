@@ -1,0 +1,97 @@
+{
+  "cpf": "22222222222",
+  "nome": "Lucas Pereira",
+  "referencia": "2026-05-31",
+  "resumo": {
+    "patrimonioTotal": 180000.0,
+    "crescimento30DiasValor": 2700.0,
+    "crescimento30DiasPercentual": 1.52,
+    "proventos90Dias": 2800.0
+  },
+  "carteira": [
+    {
+      "classe": "Renda Fixa",
+      "valor": 90000.0,
+      "percentual": 50.0
+    },
+    {
+      "classe": "Renda Variável",
+      "valor": 90000.0,
+      "percentual": 50.0
+    }
+  ],
+  "evolucaoPatrimonial": [
+    {
+      "periodo": "2025-06",
+      "valor": 155000.0,
+      "rotuloGrafico": "JUN. 25",
+      "rotuloLista": "Junho/25"
+    },
+    {
+      "periodo": "2025-07",
+      "valor": 158400.0,
+      "rotuloGrafico": "JUL. 25",
+      "rotuloLista": "Julho/25"
+    },
+    {
+      "periodo": "2025-08",
+      "valor": 162100.0,
+      "rotuloGrafico": "AGO. 25",
+      "rotuloLista": "Agosto/25"
+    },
+    {
+      "periodo": "2025-09",
+      "valor": 160800.0,
+      "rotuloGrafico": "SET. 25",
+      "rotuloLista": "Setembro/25"
+    },
+    {
+      "periodo": "2025-10",
+      "valor": 165900.0,
+      "rotuloGrafico": "OUT. 25",
+      "rotuloLista": "Outubro/25"
+    },
+    {
+      "periodo": "2025-11",
+      "valor": 168300.0,
+      "rotuloGrafico": "NOV. 25",
+      "rotuloLista": "Novembro/25"
+    },
+    {
+      "periodo": "2025-12",
+      "valor": 171000.0,
+      "rotuloGrafico": "DEZ. 25",
+      "rotuloLista": "Dezembro/25"
+    },
+    {
+      "periodo": "2026-01",
+      "valor": 174500.0,
+      "rotuloGrafico": "JAN. 26",
+      "rotuloLista": "Janeiro/26"
+    },
+    {
+      "periodo": "2026-02",
+      "valor": 173200.0,
+      "rotuloGrafico": "FEV. 26",
+      "rotuloLista": "Fevereiro/26"
+    },
+    {
+      "periodo": "2026-03",
+      "valor": 175900.0,
+      "rotuloGrafico": "MAR. 26",
+      "rotuloLista": "Março/26"
+    },
+    {
+      "periodo": "2026-04",
+      "valor": 177300.0,
+      "rotuloGrafico": "ABR. 26",
+      "rotuloLista": "Abril/26"
+    },
+    {
+      "periodo": "2026-05",
+      "valor": 180000.0,
+      "rotuloGrafico": "MAI. 26",
+      "rotuloLista": "Maio/26"
+    }
+  ]
+}
